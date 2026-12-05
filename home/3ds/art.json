@@ -1,0 +1,11 @@
+{"frame": "#ffffff",
+ "icon": [
+  {"fill": ["#2f7bff", "#1b3f9e"]},
+  {"rects": [[4, 8, 40, 24, "#ffffff"], [10, 32, 4, 4, "#ffffff"], [10, 36, 2, 3, "#ffffff"]]},
+  {"text": "Hello", "at": [24, 20], "scale": 1, "color": "#1b3f9e"}
+ ],
+ "banner": [
+  {"fill": ["#2f7bff", "#1b3f9e"]},
+  {"rects": [[26, 22, 204, 64, "#12296a"], [22, 18, 204, 64, "#ffffff"], [50, 82, 14, 10, "#ffffff"], [50, 92, 8, 8, "#ffffff"]]},
+  {"text": "Hello, World!", "at": [124, 50], "scale": 3, "color": "#1b3f9e"}
+ ]}
