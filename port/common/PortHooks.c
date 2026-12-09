@@ -1,4 +1,4 @@
-/* Hello World: the lower screen and the 3D depth of the hand port (game/port.c).
+/* Hello World: the lower screen and the 3D depth (platform/flash/port_hooks.h).
    ADAPTATION: Flash has no second screen and no stereo picture; the left eye is the original frame. The stage is 640x480:
    whole, it is shown at half its size and its one text of 8 pixels is 4 high, too small to read (New 3DS, 2026-12-04). The
    top screen shows the part with the text, pixel for pixel, and the lower one the text enlarged. */
