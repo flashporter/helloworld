@@ -43,6 +43,7 @@ static const As3GcRef HelloWorld_gcRefs[] = {
 	{(uint16_t)offsetof(HelloWorld, opaqueBackground), 1},
 	{(uint16_t)offsetof(HelloWorld, accessibilityProperties), 1},
 	{(uint16_t)offsetof(HelloWorld, scale9Grid), 0},
+	{(uint16_t)offsetof(HelloWorld, _clipBd), 0},
 	{(uint16_t)offsetof(HelloWorld, _cacheBd), 0},
 	{(uint16_t)offsetof(HelloWorld, _ct), 0},
 	{(uint16_t)offsetof(HelloWorld, focusRect), 1},
@@ -67,7 +68,7 @@ const As3Class HelloWorld_class = {
 	"HelloWorld", &FlxGame_class, (void *(*)(void))HelloWorld_new,
 	.gvt = &HelloWorld_gvt,
 	.gcRefs = HelloWorld_gcRefs,
-	.gcRefCount = 32,
+	.gcRefCount = 33,
 };
 
 HelloWorld *HelloWorld_new(void)
